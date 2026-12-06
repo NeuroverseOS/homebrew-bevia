@@ -1,9 +1,9 @@
 cask "bevia" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "0.3.74"
-  sha256 arm:   "c59dccd3b0c4840ab1d99656b1695ee51719b0c14744bc3cca92f92e14b693f4",
-         intel: "833476b7bfa99ae285be2eb8cd736a42d11ec17e48a191ccbd0bf65875fb0954"
+  version "0.3.75"
+  sha256 arm:   "24446f0e6e008761f4e6229600a77caa3e318a7ee4198aef6f5fad7cc6734137",
+         intel: "bfc477e1d21fa218af3d65a9a86d7b9c50001c02d05c72eebf411a8c317d8d2e"
 
   url "https://github.com/NeuroverseOS/bevia-releases/releases/download/desktop-v#{version}/Bevia-#{arch}.dmg",
       verified: "github.com/NeuroverseOS/bevia-releases/"
